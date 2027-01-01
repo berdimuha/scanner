@@ -1,0 +1,37 @@
+{
+  "aurorix": {
+    "description": "Aurorix shared Minecraft nodes",
+    "type": "nodes",
+    "ports": "25000-25999",
+    "hosts": [
+      "d1.aurorix.net", "d2.aurorix.net", "d3.aurorix.net", "d4.aurorix.net",
+      "d5.aurorix.net", "d6.aurorix.net", "d7.aurorix.net", "d8.aurorix.net",
+      "d9.aurorix.net", "d10.aurorix.net", "d11.aurorix.net", "d12.aurorix.net",
+      "d13.aurorix.net", "d14.aurorix.net", "d15.aurorix.net", "d16.aurorix.net",
+      "d17.aurorix.net", "d18.aurorix.net", "d19.aurorix.net", "d20.aurorix.net",
+      "d21.aurorix.net", "d22.aurorix.net", "d23.aurorix.net", "d24.aurorix.net",
+      "e1.aurorix.net", "e2.aurorix.net", "f1.aurorix.net"
+    ]
+  },
+  "mcnode": {
+    "description": "mc-node.net shared Minecraft nodes",
+    "type": "nodes",
+    "ports": "25500-25999",
+    "hosts": [
+      "node1.mc-node.net", "node2.mc-node.net", "node3.mc-node.net", "node4.mc-node.net",
+      "node5.mc-node.net", "node6.mc-node.net", "node7.mc-node.net", "node8.mc-node.net",
+      "node9.mc-node.net", "node10.mc-node.net", "node11.mc-node.net", "node12.mc-node.net",
+      "node13.mc-node.net", "node23.mc-node.net", "node24.mc-node.net", "node25.mc-node.net",
+      "node26.mc-node.net"
+    ]
+  },
+  "gamely": {
+    "description": "gamely.pro shared Minecraft nodes",
+    "type": "nodes",
+    "ports": "25500-25999",
+    "hosts": [
+      "game4.gamely.pro", "game5.gamely.pro", "game6.gamely.pro", "game7.gamely.pro",
+      "game8.gamely.pro", "game11.gamely.pro", "game12.gamely.pro"
+    ]
+  }
+}
